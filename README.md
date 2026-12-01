@@ -1,66 +1,87 @@
-OAS Lite – Offline Attendance Management System
+# OAS Lite – Offline Attendance Management System
 
-Security Assessment
+> Secure, offline-first attendance system built with java & Spring Boot.
+> 
+> Focused on **Application Security, Authentication & Authorization**.
 
-A security assessment was conducted on OAS Lite, focusing on Authentication and Authorization controls.
+**Stack:** Java 17 | Spring Boot | Spring Security | H2 Database
+**Security Tests:** 6/6 PASSED
+**Status:** Under Development
 
-The assessment identified access control weaknesses that were remediated by implementing Spring Security, including authentication enforcement and role-based access control (RBAC).
+## Table of Contents
+- [Security Assessment](#security-assessment)
+- [Project Overview](#project-overview)
+- [Technologies Used](#technologies-used)
+- [Current Features](#current-features)
+- [Development Roadmap](#development-roadmap)
+- [Application Security Focus](#application-security-focus)
+- [GRC Supporting Activities](#grc-supporting-activities)
+- [Project Status](#project-status)
+- [Author](#author)
 
-Following remediation, 6 security tests were performed, and all 6 passed (PASS), verifying that access restrictions were enforced as expected.
+## Security Assessment
 
-Assessment: Remediated and Re-tested
-Test Results: 6/6 PASS
+A security assessment was conducted on **OAS Lite**, focusing on **Authentication and Authorization** controls.
 
-📄 "View Full Security Assessment Report" (docs/security/authentication-authorization-testing.md)
+The assessment identified access control weaknesses that were **remediated by implementing Spring Security**, including authentication enforcement and role-based access control (RBAC).
+
+Following remediation, **6 security tests were performed, and all 6 passed (PASS)**, verifying that access restrictions were enforced as expected.
 
 
-Project Overview
+| Item | Result |
+|------|--------|
+| Assessment | Remediated and Re-tested |
+| Test Results | 6/6 PASS |
+| Focus Area | Authentication and Authorization |
+| Remediation | Spring Security + RBAC |
 
-OAS Lite is a web-based attendance management system built with Java and Spring Boot.
+>📄 View Full Security Assessment Report:(docs/security/authentication-authorization-testing.md)
 
-The project aims to simplify employee attendance tracking and address operational challenges such as unreliable internet connectivity and attendance recording issues.
 
-This project is being developed as a practical portfolio project, with a focus on secure web application development.
+## Project Overview
 
-Technologies Used
+**OAS Lite** is a web-based attendance management system built with **Java and Spring Boot**.
 
-- Java
-- Spring Boot
-- Spring MVC
-- Spring Data JPA
-- Thymeleaf
-- H2 Database
-- HTML
-- CSS
-- JavaScript
-- Maven
-- Git & GitHub
+The project aims to simplify employee attendance tracking and address operational challenges such as:
+-unreliable internet connectivity 
+-attendance recording issues.
 
-Current Features
+This project is being developed as a **practical portfolio project**, with a focus on **secure web application development**.
 
-- Employee management.
-- Employee registration and management.
-- Attendance check-in and check-out.
-- Prevention of duplicate check-in operations.
-- Prevention of invalid check-out operations.
-- Employee active/inactive status handling.
-- Attendance dashboard.
-- Arabic and English interface.
+## Technologies Used
+| Category | Technologies |
+|----------|--------------|
+|Backend | Java, Spring Boot, Spring MVC, Spring Data JPA |
+|Frontend | HTML, CSS, JavaScript, Thymeleaf |
+|Database | H2 Database |
+|Build and Tools | Maven, Git and GitHub |
 
-Development Roadmap
 
-- Complete offline attendance recording.
-- Implement reliable synchronization when connectivity is restored.
-- Improve authentication and authorization.
-- Perform Web Application Security Testing.
-- Test API endpoints and access control.
-- Document security findings and remediation.
+## Current Features
 
-Application Security Focus
+-[x] Employee management.
+-[x] Employee registration and management.
+-[x] Attendance check-in and check-out.
+-[x] Prevention of duplicate check-in operations.
+-[x] Prevention of invalid check-out operations.
+-[x] Employee active/inactive status handling.
+-[x] Attendance dashboard.
+-[x] Arabic and English interface.
+
+## Development Roadmap
+
+-[ ] Complete offline attendance recording.
+-[ ] Implement reliable synchronization when connectivity is restored.
+-[x]Improve authentication and authorization.
+-[ ]Perform Web Application Security Testing.
+-[x]Test API endpoints and access control.
+-[]Document security findings and remediation.
+
+## Application Security Focus
 
 Application security is an important part of this project's development.
 
-Planned security activities include:
+**Planned security activities include:**
 
 - Authentication and session security testing.
 - Authorization and access control testing.
@@ -69,7 +90,7 @@ Planned security activities include:
 - Security testing using Burp Suite.
 - Vulnerability documentation and remediation.
 
-GRC Supporting Activities
+## GRC Supporting Activities
 
 Governance, Risk, and Compliance (GRC) practices will support the application security work through:
 
@@ -78,19 +99,19 @@ Governance, Risk, and Compliance (GRC) practices will support the application se
 - Mapping relevant security risks to applicable NCA Essential Cybersecurity Controls (ECC).
 - Documenting security controls and remediation evidence.
 
-This project does not claim NCA compliance or certification.
+> Disclaimer: This project does not claim NCA compliance or certification.
 
-Project Status
+## Project Status
 
-Status: Under Development
+**Status:** Under Development
 
 OAS Lite is an educational and portfolio project. Some planned features and security assessments are still in progress.
 
-Author
+## Author
 
-Ramez Alsaadi
+**Ramez Alsaadi**
 
 Cybersecurity Student | Application Security & Web Security
 
-
+> Building secure applications, not just working applications.
 GitHub: https://github.com/Ramez-Alsaadi
