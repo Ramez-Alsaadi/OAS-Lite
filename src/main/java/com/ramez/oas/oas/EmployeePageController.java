@@ -7,9 +7,7 @@ package com.ramez.oas.oas;
 
 import com.ramez.oas.oas.service.EmployeeService;
 import com.ramez.oas.oas.Employee;
-
 import java.util.List;
-
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;

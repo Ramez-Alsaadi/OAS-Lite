@@ -5,6 +5,7 @@
 
 
 package com.ramez.oas.oas;
+import jakarta.validation.Valid;
 import com.ramez.oas.oas.service.EmployeeService;
 import com.ramez.oas.oas.Employee;
 import org.springframework.stereotype.Controller;
@@ -41,14 +42,15 @@ public class EmployeeController {
     public long getTotalEmployees() {
         return employeeService.getTotalEmployees();
     }
-    @PostMapping 
-    public Employee addEmployee(@RequestBody Employee employee){
+    @PostMapping
+    public Employee addEmployee(@Valid @RequestBody Employee employee){
         return employeeService.saveEmployee(employee);
     }
     
     @PutMapping("/{id}/status")
-public Employee updateEmployeeStatus(
+public Employee updateEmployeeStatusS(
         @PathVariable Long id,
+        @Valid
         @RequestBody Map<String, Boolean> request) {
 
     boolean active = request.get("active");

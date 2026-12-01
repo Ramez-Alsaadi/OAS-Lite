@@ -6,6 +6,10 @@
 
 package com.ramez.oas.oas;
 
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+import jakarta.validation.constraints.Pattern;
+
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -18,10 +22,19 @@ public class Employee {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    
+    @NotBlank(message = "Employee code is required")
+@Size(min = 3, max = 20, message = "Employee code must be between 3 and 20 characters")
+@Pattern(regexp = "^[a-zA-Z0-9-]+$", message = "Employee code can only contain letters, numbers, and hyphens")
     private String employeeCode;
 
+    @NotBlank(message = "Full name is required")
+@Size(min = 2, max = 100, message = "Full name must be between 2 and 100 characters")
     private String fullName;
 
+    
+@NotBlank(message = "Department is required")
+@Size(min = 2, max = 50, message = "Department must be between 2 and 50 characters") 
     private String department;
 
     private boolean active;
@@ -72,5 +85,6 @@ public class Employee {
     public void setActive(boolean active) {
         this.active = active;
     }
+
 }
 

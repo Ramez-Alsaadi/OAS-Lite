@@ -9,6 +9,11 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this temp
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="_csrf"
+          th:content="${_csrf.token}">
+    <meta name="_csrf_header"
+          th:content="${_csrf.headerName}">
     <title>Add Employee | OAS Lite</title>
 
     <style>
@@ -204,6 +209,11 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this temp
     const form = document.getElementById("employeeForm");
     const message = document.getElementById("message");
     const saveButton = document.getElementById("saveButton");
+    const csrfToken = document.querySelector('meta[name="_csrf"]').content;
+    const csrfHeader = document.querySelector('meta[name="_csrf_header"]').content;
+    console.log("CSRF Token exsists:", !!csrfToken);
+    console.log("CSRF HeaderName:", csrfHeader);
+    console.log(document.querySelector('meta[name="_csrf_header"]'));
 
     form.addEventListener("submit", async function(event) {
 
@@ -229,7 +239,8 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this temp
             const response = await fetch("/api/employees", {
                 method: "POST",
                 headers: {
-                    "Content-Type": "application/json"
+                    "Content-Type": "application/json",
+                    [csrfHeader]:csrfToken
                 },
                 body: JSON.stringify(employee)
             });
